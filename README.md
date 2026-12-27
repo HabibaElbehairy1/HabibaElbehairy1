@@ -1,67 +1,85 @@
-# Habiba Elbehairy
+<div align="center">
+
+# 👩‍💻 Habiba Elbehairy
+
 ### Junior Backend .NET Developer
 
-**C# · JavaScript · ASP.NET Core Web API · Entity Framework Core · SQL Server**
+**Building APIs. Designing backend systems. Solving real problems.**
 
-Focused on building maintainable backend systems and reliable RESTful APIs.
+C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server · Redis · JavaScript
 
-[LinkedIn](https://www.linkedin.com/in/habiba-elbehairy/) · [GitHub](https://github.com/HabibaElbehairy1)
+[LinkedIn](https://www.linkedin.com/in/habiba-elbehairy/) · [GitHub](https://github.com/HabibaElbehairy1) · [Explore My Projects](#-featured-projects)
 
----
+📍 Egypt &nbsp; | &nbsp; Open to Junior / Entry-Level Backend .NET opportunities
 
-## About Me
-
-I'm a **Junior Backend .NET Developer** based in Egypt, focused on designing and developing server-side applications with **C# and ASP.NET Core**.
-
-I enjoy working on backend architecture, database-driven applications, API design, authentication, and integrations. My goal is to write clean, maintainable code and keep improving through practical projects.
-
-- Backend development with C# and ASP.NET Core Web API.
-- Database design and data access using EF Core, LINQ, and SQL Server.
-- Building RESTful APIs with authentication and authorization.
-- Applying Repository, Unit of Work, and Specification patterns.
-- Exploring caching, payment integrations, testing, and scalable backend design.
-- Egypt · Open to Junior / Entry-Level Backend .NET opportunities.
+</div>
 
 ---
 
-## Technical Skills
+## 👋 About Me
 
-| Area | Skills |
-|---|---|
+I'm a **Junior Backend .NET Developer** focused on building maintainable server-side applications using **C# and ASP.NET Core**.
+
+I enjoy turning requirements into well-structured APIs, working with relational databases, and applying backend design principles that make applications easier to maintain and extend.
+
+- 🔹 Developing RESTful APIs with ASP.NET Core.
+- 🔹 Building data-driven applications with EF Core, LINQ, and SQL Server.
+- 🔹 Implementing authentication and authorization with Identity and JWT.
+- 🔹 Applying Repository, Unit of Work, and Specification patterns.
+- 🔹 Working with Redis caching and payment integrations.
+
+---
+
+## 🧰 Tech Stack
+
+| Category | Technologies |
+|:--|:--|
 | **Languages** | C#, JavaScript |
-| **Backend** | .NET, ASP.NET Core Web API, ASP.NET Core MVC, RESTful APIs |
-| **Data Access** | Entity Framework Core, LINQ, SQL Server |
-| **Architecture & Design** | Layered Architecture, Clean Architecture principles, Repository, Generic Repository, Unit of Work, Specification |
-| **Authentication** | ASP.NET Core Identity, JWT, Role-based Authorization |
-| **Caching & Integrations** | Redis, Stripe Payments, Webhooks |
+| **Backend** | .NET, ASP.NET Core Web API, ASP.NET Core MVC, REST APIs |
+| **Database & ORM** | SQL Server, Entity Framework Core, LINQ |
+| **Architecture** | Clean Architecture principles, Layered Architecture, Repository, Unit of Work, Specification |
+| **Security** | ASP.NET Core Identity, JWT, Role-based Authorization |
+| **Caching & Integrations** | Redis, Stripe, Webhooks |
 | **Tools** | Visual Studio, Git, GitHub, Docker, Swagger / OpenAPI |
 
 ---
 
-## Projects
+## 🚀 Featured Projects
 
-### E-Commerce API
-**ASP.NET Core 10 · Web API · Backend**
+### 🛒 E-Commerce API
+**ASP.NET Core 10 · Web API · Clean Architecture principles**
 
-A backend e-commerce solution built with a four-project architecture, covering the main workflows of an online store.
+A backend e-commerce solution organized into four projects, covering core online-store workflows.
+
+<details>
+<summary><strong>Explore features</strong></summary>
 
 - Product catalog with filtering, sorting, and pagination.
 - Customer registration, login, JWT authentication, and address management.
 - Redis-backed shopping baskets with a 30-day expiration.
 - Order creation, delivery methods, and order retrieval.
 - Stripe PaymentIntents and webhook processing.
-- Repository, Unit of Work, Specification, DTOs, and Result patterns.
+- Repository, Unit of Work, Specification, DTO, and Result patterns.
 
-**Technologies:** C#, .NET 10, ASP.NET Core Web API, EF Core, SQL Server, Redis, Identity, JWT, Stripe.
+**Core technologies:** C# · .NET 10 · ASP.NET Core Web API · EF Core · SQL Server · Redis · Identity · JWT · Stripe
 
-[View E-Commerce API source code](https://github.com/HabibaElbehairy1/E-Commerce_API)
+</details>
+
+<div align="center">
+
+[ **↗ VIEW SOURCE CODE** ](https://github.com/HabibaElbehairy1/E-Commerce_API)
+
+</div>
 
 ---
 
-### Gym Management System
+### 🏋️ Gym Management System
 **ASP.NET Core 10 · MVC · Three-Layer Architecture**
 
-A gym administration application designed to manage daily operations and keep business logic separate from presentation and data access.
+A gym administration application for managing members, trainers, memberships, and daily operations.
+
+<details>
+<summary><strong>Explore features</strong></summary>
 
 - Member profiles, health records, and photo uploads.
 - Trainer and membership-plan management.
@@ -70,36 +88,39 @@ A gym administration application designed to manage daily operations and keep bu
 - ASP.NET Core Identity and role-based authorization.
 - Repository, Unit of Work, and AutoMapper.
 
-**Technologies:** C#, .NET 10, ASP.NET Core MVC, EF Core, SQL Server, Identity, AutoMapper.
+**Core technologies:** C# · .NET 10 · ASP.NET Core MVC · EF Core · SQL Server · Identity · AutoMapper
 
-[View Gym Management System source code](https://github.com/HabibaElbehairy1/GymManagmentSystem)
+</details>
+
+<div align="center">
+
+[ **↗ VIEW SOURCE CODE** ](https://github.com/HabibaElbehairy1/GymManagmentSystem)
+
+</div>
 
 ---
 
-## Engineering Focus
+## 🎯 What I Focus On
 
-| Backend Architecture | API & Data |
-|---|---|
+| Backend Engineering | API & Data Engineering |
+|:--|:--|
 | Separation of concerns | RESTful API design |
 | Dependency Injection | Authentication & authorization |
 | Repository & Unit of Work | Relational database modeling |
 | Specification Pattern | Filtering, sorting & pagination |
-| DTOs and mapping | Caching and external integrations |
+| DTOs and mapping | Caching & external integrations |
 
 ---
 
-## GitHub
+## 🤝 Let's Connect
 
-Explore my repositories, source code, and contribution activity:
+I'm always interested in learning from other engineers, collaborating on backend projects, and exploring opportunities as a **Junior Backend .NET Developer**.
 
-[GitHub Profile](https://github.com/HabibaElbehairy1) · [E-Commerce API](https://github.com/HabibaElbehairy1/E-Commerce_API) · [Gym Management System](https://github.com/HabibaElbehairy1/GymManagmentSystem)
+<div align="center">
 
----
+[LinkedIn](https://www.linkedin.com/in/habiba-elbehairy/) &nbsp; · &nbsp; [GitHub](https://github.com/HabibaElbehairy1)
 
-## Let's Connect
+**Thanks for stopping by!**  
+*Keep learning. Keep building. Keep improving.*
 
-I'm interested in connecting with developers, learning from experienced engineers, and exploring **Junior Backend .NET Developer** opportunities.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/habiba-elbehairy/) · [Visit my GitHub](https://github.com/HabibaElbehairy1)
-
-*Thanks for visiting my profile — always learning, building, and improving.*
+</div>
