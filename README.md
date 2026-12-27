@@ -1,13 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=700&color=7B61FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Habiba+Elbehairy;Junior+Backend+.NET+Developer;Building+Reliable+RESTful+APIs" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:6C63FF,100:0A7EA4&height=230&section=header&text=Habiba%20Elbehairy&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Junior%20Backend%20.NET%20Developer&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Habiba Elbehairy — Junior Backend .NET Developer" />
 
 <p>
-<a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-HabibaElbehairy1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:"><img src="https://img.shields.io/badge/Contact-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
+  <a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=HabibaElbehairy1&label=Profile%20Views&color=7B61FF&style=flat-square" alt="Profile views" />
+**C# · ASP.NET Core Web API · Entity Framework Core · SQL Server**
+
+<sub>Focused on building maintainable backend systems and reliable RESTful APIs.</sub>
 
 </div>
 
@@ -15,102 +18,148 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Junior Backend .NET Developer** focused on building maintainable server-side applications and RESTful APIs using C# and ASP.NET Core.
+I'm a **Junior Backend .NET Developer** based in Egypt, focused on designing and developing server-side applications with **C# and ASP.NET Core**.
 
-- 💻 **Core stack:** C#, ASP.NET Core Web API, Entity Framework Core, SQL Server.
-- 🧱 Interested in layered architecture, Clean Architecture principles, and maintainable backend design.
-- 🔐 Experience building authentication, authorization, caching, and payment workflows.
-- 📚 Continuously improving my problem-solving and software engineering skills.
+I enjoy working on backend architecture, database-driven applications, API design, authentication, and integrations. My goal is to write clean, maintainable code and keep improving through practical projects.
 
-## 🧰 Tech Stack
+- 🔹 Backend development with C# and ASP.NET Core Web API.
+- 🔹 Database design and data access using EF Core, LINQ, and SQL Server.
+- 🔹 Building RESTful APIs with authentication and authorization.
+- 🔹 Applying Repository, Unit of Work, and Specification patterns.
+- 🔹 Exploring caching, payment integrations, testing, and scalable backend design.
+- 📍 Egypt · Open to Junior / Entry-Level Backend .NET opportunities.
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,python,django,sqlserver,postgres,redis,docker,git,github,visualstudio" alt="Technologies" />
+## 🧰 Technical Skills
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-6B46C1?style=for-the-badge&logo=nuget&logoColor=white" alt="Entity Framework Core" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+</p>
 
-| Area | Technologies |
+| Area | Skills |
 |---|---|
-| Backend | C#, ASP.NET Core Web API, ASP.NET Core MVC, Django REST Framework |
-| Data | Entity Framework Core, LINQ, SQL Server, PostgreSQL |
-| Architecture | Layered Architecture, Clean Architecture principles, Repository, Unit of Work, Specification |
-| API & Security | REST, JWT, ASP.NET Core Identity, Role-based Authorization |
-| Integrations | Redis, Stripe Payments, Webhooks |
-| Tools | Visual Studio, Git, GitHub, Docker, Swagger / OpenAPI |
+| **Languages** | C# |
+| **Backend** | .NET, ASP.NET Core Web API, ASP.NET Core MVC, RESTful APIs |
+| **Data Access** | Entity Framework Core, LINQ, SQL Server |
+| **Architecture & Design** | Layered Architecture, Clean Architecture principles, Repository, Generic Repository, Unit of Work, Specification |
+| **Authentication** | ASP.NET Core Identity, JWT, Role-based Authorization |
+| **Caching & Integrations** | Redis, Stripe Payments, Webhooks |
+| **Tools** | Visual Studio, Git, GitHub, Docker, Swagger / OpenAPI |
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+
+<a href="https://github.com/HabibaElbehairy1/E-Commerce_API">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HabibaElbehairy1&repo=E-Commerce_API&theme=tokyonight&hide_border=true" alt="E-Commerce API repository card" />
+</a>
+<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HabibaElbehairy1&repo=GymManagmentSystem&theme=tokyonight&hide_border=true" alt="Gym Management System repository card" />
+</a>
+
+</div>
 
 ### 🛒 E-Commerce API
-
-<a href="https://github.com/HabibaElbehairy1/E-Commerce_API"><img src="https://img.shields.io/badge/VIEW_PROJECT-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce API" /></a>
-
 **ASP.NET Core 10 · Web API · Backend**
 
-A backend e-commerce solution organized into four projects and covering core online-store workflows.
+A backend e-commerce solution built with a four-project architecture, covering the main workflows of an online store.
 
 - Product catalog with filtering, sorting, and pagination.
-- JWT authentication and customer address management.
-- Redis-powered shopping baskets with expiration.
-- Order creation and delivery methods.
+- Customer registration, login, JWT authentication, and address management.
+- Redis-backed shopping baskets with a 30-day expiration.
+- Order creation, delivery methods, and order retrieval.
 - Stripe PaymentIntents and webhook processing.
-- Repository, Unit of Work, and Specification patterns.
+- Repository, Unit of Work, Specification, DTOs, and Result patterns.
 
-**Stack:** C#, .NET 10, ASP.NET Core Web API, EF Core, SQL Server, Redis, JWT, Stripe.
+**Technologies:** C#, .NET 10, ASP.NET Core Web API, EF Core, SQL Server, Redis, Identity, JWT, Stripe.
 
-</td>
-<td width="50%" valign="top">
-
-### 🏋️ Gym Management System
-
-<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem"><img src="https://img.shields.io/badge/VIEW_PROJECT-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View Gym Management System" /></a>
-
-**ASP.NET Core 10 · MVC · Layered Architecture**
-
-A gym administration application for managing members, trainers, memberships, sessions, bookings, and attendance.
-
-- Member profiles and health records.
-- Trainer, membership, and plan management.
-- Session scheduling and booking workflows.
-- Attendance tracking and dashboard analytics.
-- Authentication and role-based authorization.
-- Three-layer separation with Repository and Unit of Work patterns.
-
-**Stack:** C#, .NET 10, ASP.NET Core MVC, EF Core, SQL Server, Identity, AutoMapper.
-
-</td>
-</tr>
-</table>
-
-## 📚 Other Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [PlantCareSystem](https://github.com/HabibaElbehairy1/PlantCareSystem) | Plant-care platform backend with e-commerce, community features, and AI-based plant disease diagnosis. | Python, Django REST Framework, PostgreSQL, JWT, PyTorch, Docker |
-| [DesignPatterns](https://github.com/HabibaElbehairy1/DesignPatterns) | Hands-on implementations of object-oriented design patterns. | Java, OOP, Design Patterns |
+<a href="https://github.com/HabibaElbehairy1/E-Commerce_API"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce API source code" /></a>
 
 ---
 
-## 📊 GitHub Statistics
+### 🏋️ Gym Management System
+**ASP.NET Core 10 · MVC · Three-Layer Architecture**
+
+A gym administration application designed to manage daily operations and keep business logic separate from presentation and data access.
+
+- Member profiles, health records, and photo uploads.
+- Trainer and membership-plan management.
+- Training sessions, bookings, and attendance tracking.
+- Dashboard analytics for members, trainers, and sessions.
+- ASP.NET Core Identity and role-based authorization.
+- Repository, Unit of Work, and AutoMapper.
+
+**Technologies:** C#, .NET 10, ASP.NET Core MVC, EF Core, SQL Server, Identity, AutoMapper.
+
+<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View Gym Management System source code" /></a>
+
+---
+
+## 🏗️ Engineering Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend Architecture</h3>
+      <ul>
+        <li>Separation of concerns</li>
+        <li>Dependency Injection</li>
+        <li>Repository & Unit of Work</li>
+        <li>Specification Pattern</li>
+        <li>DTOs and mapping</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>API & Data</h3>
+      <ul>
+        <li>RESTful API design</li>
+        <li>Authentication & authorization</li>
+        <li>Relational database modeling</li>
+        <li>Filtering, sorting & pagination</li>
+        <li>Caching and external integrations</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 GitHub Overview
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HabibaElbehairy1&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabibaElbehairy1&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HabibaElbehairy1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabibaElbehairy1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HabibaElbehairy1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
-<a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Habiba_Elbehairy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>
+I'm interested in connecting with developers, learning from experienced engineers, and exploring **Junior Backend .NET Developer** opportunities.
 
-<div align="center"><sub>Building better backends, one feature at a time. 💜</sub></div>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Habiba_Elbehairy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-HabibaElbehairy1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+
+<br />
+
+<sub>Thanks for visiting my profile — always learning, building, and improving. 💜</sub>
+
+</div>
