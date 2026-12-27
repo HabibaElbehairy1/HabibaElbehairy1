@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Habiba Elbehairy — Junior Backend .NET Developer" />
+<img src="header.svg" width="100%" alt="Habiba Elbehairy — Backend .NET Developer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
 [![Projects](https://img.shields.io/badge/Projects-Explore-EC4899?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
 
-📍 Egypt · Open to Junior / Entry-Level Backend .NET opportunities
+📍 Egypt · Open to Backend .NET opportunities
 
 </div>
 
@@ -36,10 +36,12 @@ var habiba = new BackendDeveloper
 
 <br/>
 
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core">
+  <img src="https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgN2MxIDIgNSAzIDggM3M3LTEgOC0zdjRjLTEgMi01IDMtOCAzcy03LTEtOC0zek00IDEzYzEgMiA1IDMgOCAzczctMSA4LTN2NWMwIDQtMTYgNC0xNiAweiIvPjwvc3ZnPg%3D%3D" alt="SQL Server">
+  <img src="https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+</p>
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 </div>
