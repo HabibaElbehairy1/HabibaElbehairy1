@@ -1,95 +1,116 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=500&color=7B3F9F&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Habiba+Elbehairy!;Backend+Engineer;.NET+%26+AI+Enthusiast;Clean+Architecture+Advocate" alt="Typing Animation" />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=700&color=7B61FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Habiba+Elbehairy;Junior+Backend+.NET+Developer;Building+Reliable+RESTful+APIs" alt="Typing SVG" />
+
+<p>
+<a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-HabibaElbehairy1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/habiba-elbehairy"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=HabibaElbehairy1&label=Profile%20Views&color=7B61FF&style=flat-square" alt="Profile views" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HabibaElbehairy1&label=Profile%20Views&color=7B3F9F&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Status-Building%20Grovana-9F7B3F?style=flat-square" alt="Current Status" />
-</p>
+</div>
 
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
-🚀 **Currently building:** [PlantCareSystem (Grovana)](https://github.com/HabibaElbehairy1/PlantCareSystem) — an AI-driven platform for plant diagnosis, e-commerce, and community.  
-🎯 **Focus:** Advanced ASP.NET Core, Microservices, and Cloud-native delivery.  
-💬 **Talk to me about:** .NET / EF Core, RESTful APIs, Docker, Clean Architecture.  
-📍 **Location:** Shebin El Kom, Al Minufiyah, Egypt.
+I'm a **Junior Backend .NET Developer** focused on building maintainable server-side applications and RESTful APIs using C# and ASP.NET Core.
 
----
+- 💻 **Core stack:** C#, ASP.NET Core Web API, Entity Framework Core, SQL Server.
+- 🧱 Interested in layered architecture, Clean Architecture principles, and maintainable backend design.
+- 🔐 Experience building authentication, authorization, caching, and payment workflows.
+- 📚 Continuously improving my problem-solving and software engineering skills.
 
-### 🛠️ Tech Stack
+## 🧰 Tech Stack
 
-| **Category** | **Technologies** |
-|--------------|------------------|
-| **Languages** | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=white) |
-| **Backend** | ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) ![Django REST](https://img.shields.io/badge/Django%20REST-092E20?style=flat&logo=django&logoColor=white) |
-| **Data & ORM** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white) |
-| **Architecture** | ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-2B7489?style=flat&logo=archlinux&logoColor=white) ![DDD](https://img.shields.io/badge/DDD-02569B?style=flat&logo=domain&logoColor=white) ![SOLID](https://img.shields.io/badge/SOLID-FF6C37?style=flat&logo=appveyor&logoColor=white) |
-| **AI & Delivery** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) |
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,django,sqlserver,postgres,redis,docker,git,github,visualstudio" alt="Technologies" />
 
-### 📌 Featured Work
+</div>
 
-#### 🌱 [PlantCareSystem — Grovana](https://github.com/HabibaElbehairy1/PlantCareSystem)
-> AI-powered plant care platform: diagnosis, e-commerce, and community.
-
-- 🔐 **Auth:** JWT (access/refresh) + OTP email verification.
-- 🤖 **AI:** Custom CNN (PyTorch) covering 39 plant-disease classes.
-- 🛒 **Commerce:** Cart, Wishlist, Checkout, Order tracking.
-- 🗣️ **Community:** Posts, Comments, and user interactions.
-- ⚙️ **Ops:** Fully Dockerized and cloud-ready.
-
-#### 🧩 [DesignPatterns](https://github.com/HabibaElbehairy1/DesignPatterns)
-> Hands-on implementations of classic GoF patterns in Java.
-
-- **Creational:** Singleton, Factory, Builder, Prototype.
-- **Structural:** Adapter, Decorator, Proxy, Facade.
-- **Behavioral:** Observer, Strategy, State, Command.
-- **Principles:** OOP, SOLID, Encapsulation, Polymorphism.
+| Area | Technologies |
+|---|---|
+| Backend | C#, ASP.NET Core Web API, ASP.NET Core MVC, Django REST Framework |
+| Data | Entity Framework Core, LINQ, SQL Server, PostgreSQL |
+| Architecture | Layered Architecture, Clean Architecture principles, Repository, Unit of Work, Specification |
+| API & Security | REST, JWT, ASP.NET Core Identity, Role-based Authorization |
+| Integrations | Redis, Stripe Payments, Webhooks |
+| Tools | Visual Studio, Git, GitHub, Docker, Swagger / OpenAPI |
 
 ---
 
-### 📊 GitHub Analytics
+## 🚀 Featured Projects
 
-> **💡 Note:** The stats below appear automatically on your public profile (`https://github.com/HabibaElbehairy1`). They do **not** show in the README preview while editing, but they work perfectly after saving and visiting your profile.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HabibaElbehairy1&show_icons=true&count_private=true&hide_border=true&theme=midnight-purple&bg_color=0D1117&cache_seconds=86400" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabibaElbehairy1&layout=compact&hide_border=true&theme=midnight-purple&bg_color=0D1117&cache_seconds=86400" alt="Top Languages" width="40%" />
-</p>
+### 🛒 E-Commerce API
+
+<a href="https://github.com/HabibaElbehairy1/E-Commerce_API"><img src="https://img.shields.io/badge/VIEW_PROJECT-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View E-Commerce API" /></a>
+
+**ASP.NET Core 10 · Web API · Backend**
+
+A backend e-commerce solution organized into four projects and covering core online-store workflows.
+
+- Product catalog with filtering, sorting, and pagination.
+- JWT authentication and customer address management.
+- Redis-powered shopping baskets with expiration.
+- Order creation and delivery methods.
+- Stripe PaymentIntents and webhook processing.
+- Repository, Unit of Work, and Specification patterns.
+
+**Stack:** C#, .NET 10, ASP.NET Core Web API, EF Core, SQL Server, Redis, JWT, Stripe.
+
+</td>
+<td width="50%" valign="top">
+
+### 🏋️ Gym Management System
+
+<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem"><img src="https://img.shields.io/badge/VIEW_PROJECT-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="View Gym Management System" /></a>
+
+**ASP.NET Core 10 · MVC · Layered Architecture**
+
+A gym administration application for managing members, trainers, memberships, sessions, bookings, and attendance.
+
+- Member profiles and health records.
+- Trainer, membership, and plan management.
+- Session scheduling and booking workflows.
+- Attendance tracking and dashboard analytics.
+- Authentication and role-based authorization.
+- Three-layer separation with Repository and Unit of Work patterns.
+
+**Stack:** C#, .NET 10, ASP.NET Core MVC, EF Core, SQL Server, Identity, AutoMapper.
+
+</td>
+</tr>
+</table>
+
+## 📚 Other Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [PlantCareSystem](https://github.com/HabibaElbehairy1/PlantCareSystem) | Plant-care platform backend with e-commerce, community features, and AI-based plant disease diagnosis. | Python, Django REST Framework, PostgreSQL, JWT, PyTorch, Docker |
+| [DesignPatterns](https://github.com/HabibaElbehairy1/DesignPatterns) | Hands-on implementations of object-oriented design patterns. | Java, OOP, Design Patterns |
 
 ---
 
-### ⚡ Currently Learning
+## 📊 GitHub Statistics
 
-<details>
-<summary><strong>📖 Click to expand</strong></summary>
-
-- ⚡ **ASP.NET Core:** Minimal APIs, gRPC, Performance tuning.
-- ☁️ **Azure:** App Service, Functions, Cosmos DB.
-- 📨 **Messaging:** RabbitMQ, Azure Service Bus.
-- 🚢 **Orchestration:** Kubernetes (k8s).
-- 🔄 **CI/CD:** Advanced GitHub Actions pipelines.
-
-</details>
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HabibaElbehairy1&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HabibaElbehairy1&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+</div>
 
 ---
 
-<p align="center">
-  <b>Let’s build reliable backends.</b><br>
-  <a href="https://www.linkedin.com/in/habiba-elbehairy">LinkedIn</a> · 
-  <a href="https://x.com/Habiba_Elbhairy">X</a> · 
-  <a href="https://github.com/HabibaElbehairy1">GitHub</a>
-</p>
+## 🤝 Let's Connect
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/.NET_Core_Logo.svg/2048px-.NET_Core_Logo.svg.png" alt=".NET Logo" width="60" />
-  <br><small>Powered by .NET ❤️</small>
-</p>
+<div align="center">
+<a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Habiba_Elbehairy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+<div align="center"><sub>Building better backends, one feature at a time. 💜</sub></div>
