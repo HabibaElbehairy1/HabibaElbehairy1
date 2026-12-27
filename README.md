@@ -4,7 +4,6 @@
 
 <p>
   <a href="https://www.linkedin.com/in/habiba-elbehairy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Contact-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
   <a href="https://github.com/HabibaElbehairy1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -35,9 +34,10 @@ I enjoy working on backend architecture, database-driven applications, API desig
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-6B46C1?style=for-the-badge&logo=nuget&logoColor=white" alt="Entity Framework Core" />
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-6B46C1?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -58,16 +58,12 @@ I enjoy working on backend architecture, database-driven applications, API desig
 
 ---
 
-## 🚀 Featured Projects
+## 📂 Projects
 
 <div align="center">
 
-<a href="https://github.com/HabibaElbehairy1/E-Commerce_API">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HabibaElbehairy1&repo=E-Commerce_API&theme=tokyonight&hide_border=true" alt="E-Commerce API repository card" />
-</a>
-<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HabibaElbehairy1&repo=GymManagmentSystem&theme=tokyonight&hide_border=true" alt="Gym Management System repository card" />
-</a>
+<a href="https://github.com/HabibaElbehairy1/E-Commerce_API"><img src="https://img.shields.io/badge/E--Commerce_API-View_Repository-512BD4?style=for-the-badge&logo=github&logoColor=white" alt="E-Commerce API repository" /></a>
+<a href="https://github.com/HabibaElbehairy1/GymManagmentSystem"><img src="https://img.shields.io/badge/Gym_Management_System-View_Repository-0A7EA4?style=for-the-badge&logo=github&logoColor=white" alt="Gym Management System repository" /></a>
 
 </div>
 
