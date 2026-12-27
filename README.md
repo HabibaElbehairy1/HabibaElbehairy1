@@ -1,9 +1,7 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Habiba Elbehairy — Junior Backend .NET Developer" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
-[![Projects](https://img.shields.io/badge/Projects-Explore-EC4899?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
+[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![Projects](https://img.shields.io/static/v1?label=Projects&message=Explore&color=EC4899&style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
 
 📍 Egypt · Open to Junior / Entry-Level Backend .NET opportunities
 
@@ -32,15 +30,11 @@ var habiba = new BackendDeveloper
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,js,redis,docker,git,python,django,postgres,java&perline=10" alt="C#, .NET, JavaScript, Redis, Docker, Git, Python, Django, PostgreSQL, Java" />
-
-<br/>
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![ASP.NET Core](https://img.shields.io/static/v1?label=ASP.NET%20Core&message=Web%20API&color=512BD4&style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/static/v1?label=Entity%20Framework%20Core&message=ORM&color=68217A&style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/static/v1?label=SQL%20Server&message=Database&color=CC2927&style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![JWT](https://img.shields.io/static/v1?label=JWT&message=Authentication&color=000000&style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Stripe](https://img.shields.io/static/v1?label=Stripe&message=Payments&color=635BFF&style=for-the-badge&logo=stripe&logoColor=white)
 
 </div>
 
@@ -143,9 +137,8 @@ var habiba = new BackendDeveloper
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HabibaElbehairy1)
+[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![GitHub](https://img.shields.io/static/v1?label=GitHub&message=Follow&color=181717&style=for-the-badge&logo=github&logoColor=white)](https://github.com/HabibaElbehairy1)
 
-<img src="footer.svg" width="100%" alt="Keep learning. Keep building. Keep improving." />
 
 </div>
