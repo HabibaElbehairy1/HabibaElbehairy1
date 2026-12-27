@@ -36,14 +36,11 @@ var habiba = new BackendDeveloper
 
 <br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core">
-  <img src="https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgN2MxIDIgNSAzIDggM3M3LTEgOC0zdjRjLTEgMi01IDMtOCAzcy03LTEtOC0zek00IDEzYzEgMiA1IDMgOCAzczctMSA4LTN2NWMwIDQtMTYgNC0xNiAweiIvPjwvc3ZnPg%3D%3D" alt="SQL Server">
-  <img src="https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-</p>
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAQAAADYBBcfAAACjUlEQVR42o2UWUiUYRSGn%2B9nnNQpI7FCJkttRLCVosYW2iESwaQugiwtmxaCoC4qIosW2iSDqIy8sMiKIkuKIIgowezGiFBntD0CyQjLRrFcervIQsx%2FnHP1wTkP53znvLyGfiGLWQxhhCkn%2FJBTG5SvONACJYauNX2wCezHzxcsLLpJMLtCgVafdzIfqWAsVygDhmlUmB1By5lKEh2kc5ePTGKH6QoLBGWTwmVa2ISbJlKJRjznMbVGIUHQRtw4OMYy7tHBCqJJAaYToMQEQoGRvKeC27hwMY1zuBhqqkCTKaSdnea1DQjazR0yKeAb2aZGxznAYtL4TpAo5vPAXLK75kZF6JBuaYkqdV9%2BndRsUJROy4A2a5Md6FOB3DqoRJ3VB73QXACdUnJvPkOzwTEAmU41C0lhHT9YRSPn1cYUbjJUuYykhc%2F0DADKSYDV9LABD2PMU1kUUYzFM2qoMi%2F%2F1v3fcSVOfvIKwziaVIyXq%2FhM3WAyj9c57VOctuiRXsinWJUPrlUUQS7vCFJEJPfIo5WEgQ7WD5TFBfKZyRTemFN089bcwJA6CCgHF%2FGQST3H8WspcXRrNbHY%2FK53OXKxhir8BEk2AQI6QBbNlJo2u3NbABrNDHOeajwcpUQ%2BleLlOl0kAb%2FsNxmtrQBK1Hs1qFDzZKlMEaBxylOZ%2Fai7eKkcYrCoxclR06K51IIycdJKvX3HJ%2FIAaK9ilKa78qpSR7Rd8aDd8tqDZ3QYlKHxILf26Ksatbg3d02W%2FagFPFQ7dUzUIjqpIJX1zNFamnHw2vwKJbRhKlH1HyfVIcWDkpSjLJ2wd9d%2FglIa%2BUTxDgd%2BYvhEpenUNnM6PHs0TGYmw%2BkkSBBDg6m1A38Ds2kgNOsIRoEAAAAASUVORK5CYII%3D&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-
 </div>
 
 ---
