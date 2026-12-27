@@ -2,8 +2,8 @@
 
 <img src="header.svg" width="100%" alt="Habiba Elbehairy — Junior Backend .NET Developer" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
-[![Projects](https://img.shields.io/badge/Projects-Explore-ec4899?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![Projects](https://img.shields.io/badge/Projects-Explore-EC4899?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
 
 📍 Egypt · Open to Junior / Entry-Level Backend .NET opportunities
 
@@ -36,11 +36,11 @@ var habiba = new BackendDeveloper
 
 <br/>
 
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-7c3aed?style=flat-square)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-9333ea?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-be185d?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-0891b2?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-9333EA?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-BE185D?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-0891B2?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 </div>
 
@@ -143,7 +143,7 @@ var habiba = new BackendDeveloper
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HabibaElbehairy1)
 
 <img src="footer.svg" width="100%" alt="Keep learning. Keep building. Keep improving." />
