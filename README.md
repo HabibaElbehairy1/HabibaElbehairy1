@@ -1,68 +1,151 @@
 <div align="center">
- 
-<img src="header.svg" width="100%" alt="Habiba Elbehairy, Junior Backend .NET Developer">
- 
-<br>
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge)](https://www.linkedin.com/in/habiba-elbehairy/)
-[![Projects](https://img.shields.io/badge/My_Projects-ec4899?style=for-the-badge)](#-featured-projects)
- 
-📍 Egypt · Open to Junior / Entry-Level Backend .NET roles
- 
+
+<img src="header.svg" width="100%" alt="Habiba Elbehairy — Junior Backend .NET Developer" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![Projects](https://img.shields.io/badge/Projects-Explore-ec4899?style=for-the-badge&logo=github&logoColor=white)](#-featured-projects)
+
+📍 Egypt · Open to Junior / Entry-Level Backend .NET opportunities
+
 </div>
- 
-## 👋 About Me
- 
-I build maintainable server-side applications with **C# and ASP.NET Core**, turning requirements into well-structured APIs.
- 
+
+---
+
+## 👩‍💻 About Me
+
+I'm a **Junior Backend .NET Developer** focused on building maintainable server-side applications with **C# and ASP.NET Core**. I enjoy designing APIs, working with databases, and applying backend architecture and design principles.
+
+My projects also include hands-on work with **Django REST Framework** and **Java desktop development**.
+
+```csharp
+var habiba = new BackendDeveloper
+{
+    MainFocus     = "ASP.NET Core Web APIs",
+    Architecture  = ["Clean Architecture", "Layered Architecture"],
+    Patterns      = ["Repository", "Unit of Work", "Specification"],
+    AlsoWorksWith = ["Django REST Framework", "Java"],
+    OpenToWork    = true
+};
+```
+
 ## 🧰 Tech Stack
- 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET 10](https://img.shields.io/badge/.NET_10-6d28d9?style=flat-square&logo=dotnet)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-7c3aed?style=flat-square)
-![EF Core](https://img.shields.io/badge/EF_Core-db2777?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-be185d?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-0891b2?style=flat-square&logo=jsonwebtokens)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
- 
-**Also:** MVC, REST, LINQ, Identity, Clean and Layered Architecture, Repository, Unit of Work, Specification, Webhooks, Swagger, Git.
- 
-## 🚀 Featured Projects
- 
-### 🛒 [E-Commerce API](https://github.com/HabibaElbehairy1/E-Commerce_API)
-ASP.NET Core 10 Web API in four projects, following Clean Architecture principles.
- 
-<details><summary><b>✨ Features</b></summary>
- 
-- Product filtering, sorting and pagination
-- JWT authentication and address management
-- Redis baskets with 30-day expiration
-- Orders and delivery methods
-- Stripe PaymentIntents and webhooks
-- Repository, Unit of Work, Specification, DTO and Result patterns
- 
-</details>
- 
-### 🏋️ [Gym Management System](https://github.com/HabibaElbehairy1/GymManagmentSystem)
-ASP.NET Core 10 MVC app with a three-layer architecture.
- 
-<details><summary><b>✨ Features</b></summary>
- 
-- Member profiles, health records and photo uploads
-- Trainers and membership plans
-- Sessions, bookings and attendance
-- Dashboard analytics
-- Identity with role-based authorization
-- Repository, Unit of Work and AutoMapper
- 
-</details>
- 
+
 <div align="center">
- 
-**Keep learning. Keep building. Keep improving.** 💜
- 
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,js,redis,docker,git,python,django,postgres,java&perline=10" alt="C#, .NET, JavaScript, Redis, Docker, Git, Python, Django, PostgreSQL, Java" />
+
+<br/>
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-7c3aed?style=flat-square)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-9333ea?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-be185d?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-0891b2?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
 </div>
- 
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🛒 <a href="https://github.com/HabibaElbehairy1/E-Commerce_API">E-Commerce API</a></h3>
+<p><strong>ASP.NET Core 10 · Web API · Four-project architecture</strong></p>
+<p>A backend e-commerce solution covering the core workflows of an online store.</p>
+
+<ul>
+<li>Product filtering, sorting, and pagination</li>
+<li>JWT authentication and customer addresses</li>
+<li>Redis shopping baskets</li>
+<li>Orders, Stripe payments, and webhooks</li>
+</ul>
+
+<code>.NET 10</code> <code>EF Core</code> <code>SQL Server</code> <code>Redis</code> <code>Stripe</code>
+
+<p><a href="https://github.com/HabibaElbehairy1/E-Commerce_API">↗ View source code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏋️ <a href="https://github.com/HabibaElbehairy1/GymManagmentSystem">Gym Management System</a></h3>
+<p><strong>ASP.NET Core 10 · MVC · Three-layer architecture</strong></p>
+<p>A gym administration application for managing members, trainers, and daily operations.</p>
+
+<ul>
+<li>Member profiles and health records</li>
+<li>Trainers and membership plans</li>
+<li>Sessions, bookings, and attendance</li>
+<li>Dashboard analytics and role-based access</li>
+</ul>
+
+<code>ASP.NET Core MVC</code> <code>Identity</code> <code>AutoMapper</code> <code>SQL Server</code>
+
+<p><a href="https://github.com/HabibaElbehairy1/GymManagmentSystem">↗ View source code</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🌱 <a href="https://github.com/HabibaElbehairy1/PlantCareSystem">Plant Care System</a></h3>
+<p><strong>Django REST Framework · Graduation Project</strong></p>
+<p>A plant-care platform with API-driven features and machine-learning-powered plant disease detection.</p>
+
+<ul>
+<li>Plant disease detection using a PyTorch CNN (39 classes)</li>
+<li>Shop, cart, wishlist, and orders</li>
+<li>Community posts, comments, and JWT authentication</li>
+</ul>
+
+<code>Django REST</code> <code>PyTorch</code> <code>PostgreSQL</code> <code>Docker</code>
+
+<p><a href="https://github.com/HabibaElbehairy1/PlantCareSystem">↗ View source code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📦 <a href="https://github.com/HabibaElbehairy1/DesignPatterns">Inventory Management System</a></h3>
+<p><strong>Java · Desktop Application</strong></p>
+<p>An inventory management application demonstrating object-oriented design and software design patterns.</p>
+
+<ul>
+<li>Products, suppliers, stock, orders, and reports</li>
+<li>Singleton, Factory, and Builder</li>
+<li>Proxy and Prototype patterns</li>
+</ul>
+
+<code>Java</code> <code>Swing</code> <code>SQL Server</code> <code>Design Patterns</code>
+
+<p><a href="https://github.com/HabibaElbehairy1/DesignPatterns">↗ View source code</a></p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 Engineering Focus
+
+| Backend Architecture | API & Data |
+|:--|:--|
+| Separation of concerns | RESTful API design |
+| Dependency Injection | Authentication & authorization |
+| Repository & Unit of Work | Relational database modeling |
+| Specification Pattern | Filtering, sorting & pagination |
+| DTOs and mapping | Caching and external integrations |
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-elbehairy/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HabibaElbehairy1)
+
+<img src="footer.svg" width="100%" alt="Keep learning. Keep building. Keep improving." />
+
+</div>
